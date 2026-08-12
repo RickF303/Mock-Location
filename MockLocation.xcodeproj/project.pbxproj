@@ -7,13 +7,13 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		1DBAA6B52FE76360007A7E84 /* Location Test.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Location Test.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		1DBAA6B52FE76360007A7E84 /* MockLocation.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MockLocation.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		1DBAA6B72FE76360007A7E84 /* Location Test */ = {
+		1DBAA6B72FE76360007A7E84 /* MockLocation */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "Location Test";
+			path = MockLocation;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +32,7 @@
 		1DBAA6AC2FE76360007A7E84 = {
 			isa = PBXGroup;
 			children = (
-				1DBAA6B72FE76360007A7E84 /* Location Test */,
+				1DBAA6B72FE76360007A7E84 /* MockLocation */,
 				1DBAA6B62FE76360007A7E84 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -40,7 +40,7 @@
 		1DBAA6B62FE76360007A7E84 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				1DBAA6B52FE76360007A7E84 /* Location Test.app */,
+				1DBAA6B52FE76360007A7E84 /* MockLocation.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +48,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		1DBAA6B42FE76360007A7E84 /* Location Test */ = {
+		1DBAA6B42FE76360007A7E84 /* MockLocation */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 1DBAA6C02FE76362007A7E84 /* Build configuration list for PBXNativeTarget "Location Test" */;
+			buildConfigurationList = 1DBAA6C02FE76362007A7E84 /* Build configuration list for PBXNativeTarget "MockLocation" */;
 			buildPhases = (
 				1DBAA6B12FE76360007A7E84 /* Sources */,
 				1DBAA6B22FE76360007A7E84 /* Frameworks */,
@@ -61,13 +61,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				1DBAA6B72FE76360007A7E84 /* Location Test */,
+				1DBAA6B72FE76360007A7E84 /* MockLocation */,
 			);
-			name = "Location Test";
+			name = MockLocation;
 			packageProductDependencies = (
 			);
-			productName = "Location Test";
-			productReference = 1DBAA6B52FE76360007A7E84 /* Location Test.app */;
+			productName = MockLocation;
+			productReference = 1DBAA6B52FE76360007A7E84 /* MockLocation.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 1DBAA6B02FE76360007A7E84 /* Build configuration list for PBXProject "Location Test" */;
+			buildConfigurationList = 1DBAA6B02FE76360007A7E84 /* Build configuration list for PBXProject "MockLocation" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -99,7 +99,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				1DBAA6B42FE76360007A7E84 /* Location Test */,
+				1DBAA6B42FE76360007A7E84 /* MockLocation */,
 			);
 		};
 /* End PBXProject section */
@@ -261,12 +261,13 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.test.Location-Test";
+				PRODUCT_BUNDLE_IDENTIFIER = com.rickf.MockLocation;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -293,12 +294,13 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.test.Location-Test";
+				PRODUCT_BUNDLE_IDENTIFIER = com.rickf.MockLocation;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -313,7 +315,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		1DBAA6B02FE76360007A7E84 /* Build configuration list for PBXProject "Location Test" */ = {
+		1DBAA6B02FE76360007A7E84 /* Build configuration list for PBXProject "MockLocation" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				1DBAA6BE2FE76362007A7E84 /* Debug */,
@@ -322,7 +324,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		1DBAA6C02FE76362007A7E84 /* Build configuration list for PBXNativeTarget "Location Test" */ = {
+		1DBAA6C02FE76362007A7E84 /* Build configuration list for PBXNativeTarget "MockLocation" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				1DBAA6C12FE76362007A7E84 /* Debug */,

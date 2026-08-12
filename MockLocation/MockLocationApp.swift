@@ -1,6 +1,6 @@
 //
-//  Location_TestApp.swift
-//  Location Test
+//  MockLocationApp.swift
+//  MockLocation
 //
 //  Created by Rick on 21/06/2026.
 //
@@ -8,7 +8,7 @@
 import SwiftUI
 
 @main
-struct Location_TestApp: App {
+struct MockLocationApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()

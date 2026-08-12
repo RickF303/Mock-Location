@@ -1,6 +1,6 @@
 //
 //  ContentView.swift
-//  Location Test
+//  MockLocation
 //
 //  Created by Rick on 21/06/2026.
 //
@@ -13,7 +13,7 @@ struct ContentView: View {
             Image(systemName: "globe")
                 .imageScale(.large)
                 .foregroundStyle(.tint)
-            Text("Hello, world!")
+            Text("Hey Rick! Welcome to Canary Wharf!")
         }
         .padding()
     }

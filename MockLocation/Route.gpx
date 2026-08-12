@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Xcode">
+    <wpt lat="41.387015" lon="2.170047">
+        <name>Barcelona 1</name>
+    </wpt>
+    <wpt lat="41.386330" lon="2.170750">
+        <name>Barcelona 2</name>
+    </wpt>
+    <wpt lat="41.385280" lon="2.171690">
+        <name>Barcelona 3</name>
+    </wpt>
+    <wpt lat="41.384180" lon="2.172410">
+        <name>Barcelona 4</name>
+    </wpt>
+    <wpt lat="41.383050" lon="2.173120">
+        <name>Barcelona 5</name>
+    </wpt>
+    <wpt lat="41.381930" lon="2.174000">
+        <name>Barcelona 6</name>
+    </wpt>
+    <wpt lat="41.380760" lon="2.175020">
+        <name>Barcelona 7</name>
+    </wpt>
+</gpx>
